@@ -1,0 +1,11 @@
+{
+  "base": "clean",
+  "seed": 401,
+  "steps": 1120,
+  "compare": "final_development.f1",
+  "tie_break": "first rate in list",
+  "rates": {
+    "deb_span": [0.000012,0.00002,0.00003],
+    "roberta_grid": [0.000015,0.000025,0.000035]
+  }
+}

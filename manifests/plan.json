@@ -1,0 +1,15 @@
+{
+  "systems": ["deb_span","roberta_grid"],
+  "seeds": [17,31,47,71,89,107,137,163,197,229],
+  "steps": 1120,
+  "batch": 32,
+  "strata": [
+    {"name":"swap","variants":["armA","armB"],"n":10},
+    {"name":"pooling","variants":["clean","pool","uniform","add258"],"n":5},
+    {"name":"single_fixed","variants":["14lap-fixed","14res-fixed","15res-fixed","16res-fixed"],"n":5},
+    {"name":"single_passes","variants":["14lap","14res","15res","16res"],"n":5},
+    {"name":"peer","variants":["review00","review01","review10","review11"],"n":10},
+    {"name":"label","variants":["labelsA","labelsB"],"n":10}
+  ],
+  "resample":{"unit":"review","replicates":20000,"rng":243290}
+}

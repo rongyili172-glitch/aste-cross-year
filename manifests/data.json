@@ -1,0 +1,55 @@
+{
+  "repository": "https://github.com/xuuuluuu/SemEval-Triplet-data",
+  "commit": "d0df6600b259b6114de23cc5047c7e776cd89750",
+  "folder": "ASTE-Data-V2-EMNLP2020",
+  "files": {
+    "14lap/dev_triplets.txt": {
+      "sha256": "0adbf20fc75284d5d49523f56ec368d94a9da305e87411e0c627d12cd4510bc0",
+      "bytes": 29067
+    },
+    "14lap/test_triplets.txt": {
+      "sha256": "413a3f655409af25bcb03a9499709925349fff3edbc3a7ca95fc6cdf788eeb92",
+      "bytes": 38741
+    },
+    "14lap/train_triplets.txt": {
+      "sha256": "512ea143794332967b346d76791bba10e0c10c5d20d8e1fa8f6534c2069f9b7c",
+      "bytes": 121667
+    },
+    "14res/dev_triplets.txt": {
+      "sha256": "80a7a26e642df87db2c9ae7e1173827cb718c2ff88f11614f5c652163b1d62d1",
+      "bytes": 38008
+    },
+    "14res/test_triplets.txt": {
+      "sha256": "e3dcc31f520bc2e654fc6b2c588bb3e0c7f0f24b93a56dc585a3079480d871a5",
+      "bytes": 64062
+    },
+    "14res/train_triplets.txt": {
+      "sha256": "feec35b67e697ad6908f14e8579fc3a025714485976784db0bf4018ddb32e97e",
+      "bytes": 165057
+    },
+    "15res/dev_triplets.txt": {
+      "sha256": "14b900f7fa7327c479091d3905c3706c72f35f8af825dc2e114da64cf9f8d270",
+      "bytes": 16639
+    },
+    "15res/test_triplets.txt": {
+      "sha256": "1079183e82e91cb2e6c93e79826c47230bca9152631fff5c37bac450062c0153",
+      "bytes": 36847
+    },
+    "15res/train_triplets.txt": {
+      "sha256": "11c5abe1de8ad284a8d06596a8be45674e0ec153beb161b8378f88f61bf2b5db",
+      "bytes": 68765
+    },
+    "16res/dev_triplets.txt": {
+      "sha256": "c3a6bf12a879c947842964725a4e387ba85619bfc8e5ed8a889ebe87e9784594",
+      "bytes": 22793
+    },
+    "16res/test_triplets.txt": {
+      "sha256": "de842428dc8bc11a4eee87b0ba382b0a59ef37b973a92829759caa8664208630",
+      "bytes": 36342
+    },
+    "16res/train_triplets.txt": {
+      "sha256": "6cbbd94268889e751422776f3558212650e633e3c39366cc33b5a5785fd310a4",
+      "bytes": 98311
+    }
+  }
+}

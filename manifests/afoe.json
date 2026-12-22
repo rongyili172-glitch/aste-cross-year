@@ -1,0 +1,55 @@
+{
+  "repository": "https://github.com/qiaosun22/MiniConGTS",
+  "commit": "5e935bf025562ae188dc8542e5940b08f2036823",
+  "folder": "data/D1",
+  "files": {
+    "lap14/dev.json": {
+      "sha256": "ba4333bd71d0ca84192095985cfec8c1e9502651dbec7b58090ddcd28497d45c",
+      "bytes": 258029
+    },
+    "lap14/test.json": {
+      "sha256": "1ae2b582a934358d840fffcfc35b82a9311800f0bbc1c4e5dded029f20675265",
+      "bytes": 311723
+    },
+    "lap14/train.json": {
+      "sha256": "dab3be5f1051cc1cf0bbaf1f4fef18f3fb14d2089ca7e09f19ad35be7f012e93",
+      "bytes": 981802
+    },
+    "res14/dev.json": {
+      "sha256": "ef74906ff08fd699c9654d10b59fd8f85fb00a29c67555cc3736d74b0a207cfc",
+      "bytes": 331707
+    },
+    "res14/test.json": {
+      "sha256": "4064d4a9f5c3dacffbcd90cf206b84c54fe6d3292d88ce4d95cb9ab7df053986",
+      "bytes": 570690
+    },
+    "res14/train.json": {
+      "sha256": "90670f1326ece2473d11075c9692abfefd64be106186bdeca565087097009162",
+      "bytes": 1388921
+    },
+    "res15/dev.json": {
+      "sha256": "b22677ba37b8d67148503a8afa4205a3712e00c163b980f61a9da95fd9625571",
+      "bytes": 132511
+    },
+    "res15/test.json": {
+      "sha256": "b0cbfe597ea7e8863a00312b1426bad96cef4e3147ddc920c7a33633e6e3b3e9",
+      "bytes": 302078
+    },
+    "res15/train.json": {
+      "sha256": "01cc3cb5efd63ec41166e5c3cd23e424d31634dffd6621e11e8f8a60eb7e2e79",
+      "bytes": 556944
+    },
+    "res16/dev.json": {
+      "sha256": "5bf42d67b7ae7af6e7b922cdbfd10e97a54b2d813d380848841b323ebdd30979",
+      "bytes": 193130
+    },
+    "res16/test.json": {
+      "sha256": "2845d24a506d7d5ce2bfa8e93ae7984d04761750e33d6eb7549ba03f2451d49f",
+      "bytes": 315284
+    },
+    "res16/train.json": {
+      "sha256": "9828a8015404fe70cb1644d16e95ffed045b1b53e5cb58cf0e23a797f98d6e43",
+      "bytes": 797863
+    }
+  }
+}

@@ -1,0 +1,13 @@
+/data/
+/models/
+/results/
+/.venv/
+.env
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+*.safetensors
+*.bin
+*.pt
+*.log
